@@ -68,7 +68,7 @@ export default defineConfig({
       name: 'chromium',
       use: { 
         ...devices['Desktop Chrome'],
-        storageState: STORAGE_STATE, // Automatically picks the correct env json file
+ //       storageState: STORAGE_STATE, // Automatically picks the correct env json file
         viewport: null,               // Removes the fixed size
         deviceScaleFactor: undefined, // Removes the conflict error 
       },
